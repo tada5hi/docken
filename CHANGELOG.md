@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.2](https://github.com/tada5hi/docken/compare/v3.0.1...v3.0.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#126](https://github.com/tada5hi/docken/issues/126)) ([e1ebfe7](https://github.com/tada5hi/docken/commit/e1ebfe7ebe76f2d1b6da90861f3956c8bfd4d50f))
+* **deps:** bump the minorandpatch group across 1 directory with 4 updates ([#124](https://github.com/tada5hi/docken/issues/124)) ([7215093](https://github.com/tada5hi/docken/commit/7215093520b893c8ac37b8c03e9fafb73cde7d38))
+
 ## [3.0.1](https://github.com/tada5hi/docken/compare/v3.0.0...v3.0.1) (2026-11-25)
 
 
